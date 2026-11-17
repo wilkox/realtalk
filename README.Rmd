@@ -22,8 +22,10 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/wilkox/realtalk/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/wilkox/realtalk/actions/workflows/R-CMD-check.yaml)
-[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![Lifecycle: deprecated](https://img.shields.io/badge/lifecycle-deprecated-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#deprecated)
 <!-- badges: end -->
+
+**This package is deprecated and no longer maintained.**
 
 `realtalk` is an R package for interacting with the OpenAI Realtime API. It provides functionality for bidirectional streaming of text and audio to and from the OpenAI API.
 
